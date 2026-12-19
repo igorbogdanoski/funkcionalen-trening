@@ -10,7 +10,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('ft-' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('ft-' + k, JSON.stringify(v)); } catch (e) { /* приватен режим */ } }
 };
-const SIZES = {"Esej_Profesionalen_pristap_FT.pdf": 1454994, "Esej_Profesionalen_pristap_FT.docx": 1387171, "Beleshki_za_izmenite.docx": 18776, "Prezentacija_svetla.pdf": 13593495, "Prezentacija_svetla.pptx": 14712853, "Prezentacija_temna.pdf": 16616382, "Prezentacija_temna.pptx": 18295398, "Podkast_Funkcionalen_trening.m4a": 7754525, "Podkast_Naukata_zad_FT.m4a": 35484160, "Video_Funkcionalen_trening.mp4": 12445584, "Sliki_od_esejot.zip": 1287065};
+const SIZES = {"Esej_Profesionalen_pristap_FT.pdf": 1454994, "Esej_Profesionalen_pristap_FT.docx": 1387171, "Beleshki_za_izmenite.docx": 18776, "Prezentacija_svetla.pdf": 13593495, "Prezentacija_svetla.pptx": 14712853, "Prezentacija_temna.pdf": 16616382, "Prezentacija_temna.pptx": 18295398, "Podkast_Funkcionalen_trening.m4a": 7754525, "Podkast_Naukata_zad_FT.m4a": 35484160, "Funkcionalen_trening.apk": 1264222, "Video_Funkcionalen_trening.mp4": 12445584, "Sliki_od_esejot.zip": 1287065};
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ------------------------------------------------------------ помошни */
@@ -652,6 +652,7 @@ function glossary() {
 
 /* ------------------------------------------------------------ материјали */
 const DLS = [
+  ['Funkcionalen_trening.apk', 'APK', 'Android-апликација', 'инсталација на телефон', '#7ee081'],
   ['Esej_Profesionalen_pristap_FT.pdf', 'PDF', 'Есеј — уредена верзија', '63 стр., за читање и печатење', '#ff7a1a'],
   ['Esej_Profesionalen_pristap_FT.docx', 'DOCX', 'Есеј — Word', 'за уредување или Google Docs', '#4fb3e8'],
   ['Beleshki_za_izmenite.docx', 'DOCX', 'Белешки за измените', 'сите поправки и непроверливи ставки', '#4fb3e8'],

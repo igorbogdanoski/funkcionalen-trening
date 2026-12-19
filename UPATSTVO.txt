@@ -28,7 +28,11 @@
    и PDF/PPTX-документите, двата подкаста и видеото (околу 117 MB).
 
 4. APK ЗА ANDROID
-   Најлесен пат (по точка 2):
+   Готова апликација: materijali/Funkcionalen_trening.apk (се презема и од
+   делот „Апликација“ на страницата). Таа ја отвора објавената страница
+      https://igorbogdanoski.github.io/funkcionalen-trening/
+   и бара Chrome на телефонот.
+   Нов APK (на пр. за друга адреса), по точка 2:
       pwabuilder.com -> внесете ја https-адресата -> Package for stores ->
       Android -> Download. Се добива потпишан APK (за директна инсталација)
       и AAB (за Google Play). Апликацијата е обвивка (TWA) околу страницата
@@ -38,6 +42,7 @@
 
 5. СОДРЖИНА НА ПАПКАТА
    index.html            интерактивен придружник (модули, квиз, материјали)
+   materijali/Funkcionalen_trening.apk   Android-апликација
    esej.html             целиот есеј во читач со врски до литературата
    materijali/           есеј (PDF, DOCX), белешки, две презентации (PDF, PPTX),
                          два подкаста (M4A, 8 и 36 мин.), видео (MP4),
