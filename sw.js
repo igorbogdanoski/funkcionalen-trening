@@ -1,7 +1,7 @@
 /* Service worker: офлајн работа на страницата.
    Школка (HTML, CSS, JS, слики, слајдови) — кеш при инсталација.
    Материјали (PDF, PPTX, аудио, видео) — кеш на барање, со поддршка за Range (аудио/видео). */
-const VERSION = 'e9ae314ce7';
+const VERSION = '91f2eeccc7';
 const SHELL = 'ft-shell-' + VERSION;
 const MEDIA = 'ft-materijali';
 const PRECACHE = [
