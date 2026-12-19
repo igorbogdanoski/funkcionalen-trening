@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Професионален пристап во функционалниот тренинг</title>
+<meta name="claude:search" content="Интерактивен академски придружник на есеј за функционален тренинг на македонски јазик. Читателот истражува модел на кинетички синџир, докази по популации, скрининг, калкулатори за оптоварување, мезоциклус, квиз за одбрана и материјали за преземање. Изгледа како студиски микросајт со темносина лента, графикони и картички.">
+<meta name="description" content="Интерактивен академски придружник на есејот „Професионален пристап во функционалниот тренинг“ (ФФОСЗ – УКИМ, Аеробик и пилатес): докази, дијагностика, програмирање, етика, квиз, подкасти, видео и материјали за преземање.">
+<meta name="theme-color" content="#10223a">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Професионален пристап во функционалниот тренинг">
+<meta property="og:description" content="Интерактивен академски придружник на есејот: докази, дијагностика, програмирање, етика и материјали.">
+<meta property="og:image" content="ikoni/og-1200x630.png">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikoni/favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="ikoni/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Функц. тренинг">
+<link rel="stylesheet" href="css/app.css">
+<script>try{if(localStorage.getItem('ft-projector')==='1')document.documentElement.classList.add('projector')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#sodrzina">Прескокни до содржината</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M3 19 8 5l5 14M4.8 14h6.4M15 19l3-8 3 8m-5-2.5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#pocetok"><img src="ikoni/icon-192.png" alt="" width="32" height="32"><span>Функционален<br>тренинг</span></a>
+  <nav class="nav" aria-label="Модули">
+   <a href="#kontinuum">Концепт</a><a href="#biomehanika">Биомеханика</a><a href="#dokazi">Докази</a><a href="#bezbednost">Безбедност</a><a href="#dijagnostika">Дијагностика</a><a href="#programiranje">Програмирање</a><a href="#etika">Етика</a><a href="#odbrana">Одбрана</a><a href="#materijali">Материјали</a><a href="#rechnik">Речник</a>
+  </nav>
+  <span class="grow"></span>
+  <span class="offline-dot" title="Офлајн режим" aria-label="Офлајн режим"></span>
+  <button class="tbtn" id="btnSearch" aria-label="Пребарај (Ctrl+K)" title="Пребарај (Ctrl+K)"><svg><use href="#i-search"/></svg></button>
+  <button class="tbtn" id="btnProj" aria-pressed="false" aria-label="Поголем текст за презентирање" title="Поголем текст (режим за проектор)"><svg><use href="#i-text"/></svg></button>
+  <a class="tbtn" href="esej.html" title="Прочитај го целиот есеј"><svg><use href="#i-book"/></svg><span class="hide-s">Есеј</span></a>
+  <button class="tbtn install" id="btnInstall" hidden><svg><use href="#i-phone"/></svg>Инсталирај</button>
+ </div>
+</header>
+
+<main id="sodrzina">
+
+<!-- ======================= ХЕРОЈ ======================= -->
+<section class="hero" id="pocetok" aria-labelledby="h-title">
+ <div class="wrap">
+  <div>
+   <p class="kicker">УКИМ · Факултет за физичко образование, спорт и здравје · Аеробик и пилатес</p>
+   <h1 id="h-title">Професионален пристап во функционалниот тренинг</h1>
+   <p class="lead">Интерактивен придружник на академскиот есеј: истражете ги доказите, дијагностиката, програмирањето и етиката — со алатки што се користат во вистинска пракса.</p>
+   <p class="thesis"><b>Централна теза:</b> вежбите и реквизитите сами по себе не се ниту „функционални“, ниту „безбедни“ — такви стануваат преку стручната, научно заснована и етички одговорна одлука на кинезиологот.</p>
+   <div class="row">
+    <a class="btn" href="esej.html"><svg><use href="#i-book"/></svg>Читај го есејот</a>
+    <a class="btn ghost" href="#materijali"><svg><use href="#i-play"/></svg>Подкасти, видео, слајдови</a>
+   </div>
+   <div class="meta">
+    <div><b>Леонид Богданоски</b>Кандидат, индекс 7602 (II год.)</div>
+    <div><b>проф. д-р Горан Никовски</b>Ментор</div>
+    <div><b>Скопје, декември 2026</b>Наративен преглед · 63 стр.</div>
+   </div>
+  </div>
+  <figure class="chain" style="margin:0">
+   <svg id="chainSvg" viewBox="0 0 560 640" role="img" aria-labelledby="chainT chainD">
+    <title id="chainT">Модел „зглоб по зглоб“</title>
+    <desc id="chainD">Човечка фигура со осум зглобни комплекси што наизменично бараат мобилност и стабилност, од стапалото до рамото, и пулс на сила што патува од подлогата нагоре по кинетичкиот синџир.</desc>
+    <g fill="none" stroke="#2f5683" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M150 140 L122 240 L112 330"/><path d="M270 140 L298 240 L308 330"/>
+     <path d="M186 340 L180 462 L178 574"/><path d="M234 340 L240 462 L242 574"/>
+    </g>
+    <path d="M150 128 Q210 112 270 128 L258 252 Q252 300 248 334 L172 334 Q168 300 162 252 Z" fill="#1d3a5e" stroke="#2f5683" stroke-width="3"/>
+    <circle cx="210" cy="66" r="34" fill="#1d3a5e" stroke="#2f5683" stroke-width="3"/>
+    <path d="M178 574 L146 596 M242 574 L274 596" stroke="#2f5683" stroke-width="14" stroke-linecap="round"/>
+    <line x1="60" y1="606" x2="330" y2="606" stroke="#4fb3e8" stroke-width="2" stroke-dasharray="6 6"/>
+    <path id="kpath" d="M268 600 L242 574 L240 462 L234 342 L210 296 L210 214 L238 170 L270 138 L298 240 L308 330" fill="none" stroke="#ff7a1a" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".55"/>
+    <circle r="9" fill="#ff7a1a" id="pulse"><animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto"><mpath href="#kpath"/></animateMotion></circle>
+    <g id="joints"></g>
+    <text x="64" y="630" fill="#b9cbe0" font-size="15">подлога → нозе → колк и труп → рамо → рака</text>
+   </svg>
+   <figcaption class="cap">Модел „зглоб по зглоб“ (Boyle, 2016). Кликнете на зглоб: <span style="color:#4fb3e8">●</span> мобилност, <span style="color:#fff">■</span> стабилност.</figcaption>
+   <div class="card" id="jointInfo" style="margin-top:10px;background:#16304f;border-color:#2a4a72;color:#fff" aria-live="polite"></div>
+  </figure>
+ </div>
+</section>
+
+<section class="figs" aria-label="Клучни бројки">
+ <div class="wrap">
+  <div class="fig"><b>24–34 %</b><span>помалку паѓања кај постари лица со програми за рамнотежа и функционални вежби</span><cite>Sherrington et al., 2019</cite></div>
+  <div class="fig"><b>24,7 %</b><span>сензитивност на FMS — пропушта околу три четвртини од идните повреди</span><cite>Dorrel et al., 2015</cite></div>
+  <div class="fig"><b>OR 3,5</b><span>поголеми шанси за повреда при наизменично менување Rx и скалиран товар</span><cite>Mehrab et al., 2023</cite></div>
+  <div class="fig"><b>3,2</b><span>повреди на 1.000 часа HIFT — споредливо со другите форми на тренинг со отпор</span><cite>Hülsmann et al., 2021</cite></div>
+ </div>
+</section>
+
+<!-- ======================= 2. КОНЦЕПТ ======================= -->
+<section class="band" id="kontinuum" aria-labelledby="h-kont">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 2 · Концептуална рамка</span><h2 id="h-kont">Функционалноста е континуум, не етикета на вежба</h2>
+   <p>Меѓународниот e-Delphi консензус (Pereira et al., 2025) ја дефинира функционалноста преку прашањето „за кого и за која цел“. Изберете клиент и видете како истата вежба менува вредност.</p></div>
+   <a class="readlink" href="esej.html#pog-2-1">Прочитај 2.1 во есејот →</a></div>
+  <div class="tabs" role="tablist" id="profTabs" aria-label="Профил на клиент"></div>
+  <div class="grid2">
+   <div id="profMatrix" class="bars" aria-live="polite"></div>
+   <div class="card" id="profNote"></div>
+  </div>
+  <p class="note">Проценките се квалитативни и илустративни: изведени се од принципот на динамичка кореспонденција (Verkhoshansky &amp; Siff, 2009) и наодите во есејот, а не од мерења.</p>
+
+  <div class="sub">
+   <h3>Три комплементарни столба во наставата по Аеробик и пилатес</h3>
+   <div class="grid3" id="pillars"></div>
+  </div>
+
+  <div class="sub">
+   <h3>Пет столба на професионалниот пристап</h3>
+   <p class="muted">Слабоста во кој било столб ја поништува вредноста на другите — затоа професионалниот пристап е синџир, а не мени.</p>
+   <div class="steps" id="fivePillars"></div>
+   <div class="card" id="fivePillarInfo" style="margin-top:12px" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 2. БИОМЕХАНИКА ======================= -->
+<section class="band alt" id="biomehanika" aria-labelledby="h-bio">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 2.4 · Биомеханика и неврофизиологија</span><h2 id="h-bio">Силата се пренесува од подлогата нагоре — и мора да стигне навреме</h2>
+   <p>Четири концепти што го одвојуваат професионалниот избор на вежба од имитацијата на спортското движење.</p></div>
+   <a class="readlink" href="esej.html#pog-2-4">Прочитај 2.4 во есејот →</a></div>
+  <div class="tabs" role="tablist" id="bioTabs" aria-label="Биомеханички концепт">
+   <button role="tab" aria-selected="true" data-k="rfd">Стапка на развој на сила</button>
+   <button role="tab" aria-selected="false" data-k="kibler">Проксимално-дистален пренос</button>
+   <button role="tab" aria-selected="false" data-k="okc">OKC и CKC</button>
+   <button role="tab" aria-selected="false" data-k="verk">Динамичка кореспонденција</button>
+  </div>
+
+  <div class="panel" data-p="rfd">
+   <div class="grid2">
+    <div>
+     <svg class="chart" id="rfdChart" viewBox="0 0 600 300" role="img" aria-label="Шематска крива сила–време со раната и доцната фаза на развој на сила"></svg>
+     <label class="lbl2" for="rfdT">Време од почетокот на контракцијата: <b id="rfdTv">150 ms</b></label>
+     <input type="range" id="rfdT" min="0" max="450" step="5" value="150">
+    </div>
+    <div class="out" id="rfdOut" aria-live="polite"></div>
+   </div>
+   <p class="note">Кривата е шематска (без мерни вредности). Временските прозорци се според Maffiuletti et al. (2016): рана фаза 50–75 ms, доцна фаза над ~100 ms; експлозивните спортски движења често траат под 250 ms, а максималната сила се достигнува по 300 ms.</p>
+  </div>
+
+  <div class="panel" data-p="kibler" hidden>
+   <div class="grid2">
+    <div>
+     <h3>Нозете и трупот се „моторот“</h3>
+     <p>Кај тенискиот сервис нозете и трупот создаваат околу <b>51–55 %</b> од вкупната кинетичка енергија (Kibler et al., 2006).</p>
+     <p>Ако енергијата од колковите и трупот се намали за <b>20 %</b>, рамото мора да ја зголеми ротациската брзина за околу <b>34 %</b> за да се задржи истата брзина на топката — механизам поврзан со повредите од преоптоварување кај фрлачките спортови.</p>
+     <p class="muted">Импликација: тренингот за рамо кај фрлачите започнува од стапалото, колкот и трупот.</p>
+    </div>
+    <div>
+     <div class="bars" id="kiblerBars"></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="panel" data-p="okc" hidden>
+   <div class="grid2">
+    <div class="card"><h3>Отворен кинетички синџир (OKC)</h3><p>Дисталниот сегмент се движи слободно (на пр. екстензија на колено на справа). Изолира мускул, дозволува прецизно дозирање во рана рехабилитација.</p><p>По реконструкција на ACL, OKC вежбите беа <b>поповолни за силата на квадрицепсот</b>, без конзистентни разлики во болката, лакситетот и функцијата (Pamboris et al., 2024; 9 RCT). <span class="ev vlo">многу ниска до ниска сигурност</span></p></div>
+    <div class="card"><h3>Затворен кинетички синџир (CKC)</h3><p>Дисталниот сегмент е фиксиран (чучањ, исчекор, склек). Ко-контракција и проприоцептивен прилив за динамичка зглобна стабилност.</p><p>Кај остеоартритис на коленото CKC вежбите ја намалуваат болката и ја подобруваат функцијата во однос на отсуство на интервенција (Fadil et al., 2025). <span class="ev lo">ниска сигурност</span></p></div>
+   </div>
+   <p class="synth" style="margin-top:14px"><b>Синтеза:</b> комбинацијата OKC + CKC, дозирана според фазата и целта, е пооправдана од догматското фаворизирање на кој било модалитет.</p>
+  </div>
+
+  <div class="panel" data-p="verk" hidden>
+   <p>Пред да изберете вежба „за пренос“, проверете ги петте критериуми на динамичка кореспонденција (Verkhoshansky &amp; Siff, 2009). Изберете спортска задача и вежба.</p>
+   <div class="grid2">
+    <div class="form">
+     <div class="f"><label for="vTask">Целна спортска задача</label><select id="vTask"></select></div>
+     <div class="f"><label for="vEx">Предложена вежба</label><select id="vEx"></select></div>
+    </div>
+    <div class="out" id="vOut" aria-live="polite"></div>
+   </div>
+   <p class="note">Оценките се педагошки примери за примена на критериумите, не мерни податоци.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 4. ДОКАЗИ ======================= -->
+<section class="band" id="dokazi" aria-labelledby="h-dok">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 4 · Научни докази</span><h2 id="h-dok">Ефектите се реални, но специфични за популацијата</h2>
+   <p>Најсилни се за самостојноста и паѓањата кај постарите; во директни споредби со добар традиционален тренинг разликите се мали.</p></div>
+   <a class="readlink" href="esej.html#pog-4">Прочитај поглавје 4 →</a></div>
+  <div class="tabs" role="tablist" id="popTabs" aria-label="Популација"></div>
+  <div class="grid2" id="popPanel" aria-live="polite"></div>
+
+  <div class="sub">
+   <h3>Големини на ефект од мета-анализите</h3>
+   <div class="legend"><span><i style="background:var(--blue)"></i>Постари возрасни</span><span><i style="background:var(--orange)"></i>Здрави возрасни (HIFT)</span><span><i style="border:2px solid var(--ink2)"></i>Празен круг — незначаен ефект</span></div>
+   <svg class="chart" id="forestPop" role="img" aria-label="Forest-график: стандардизирани разлики на средини со 95 % интервали на доверба"></svg>
+   <p class="note">SMD со 95 % CI. Извори: Nieves-Silva et al. (2026); Morrison et al. (2023); Wilke и Mohr (2020). Задржете го покажувачот над ред за детали.</p>
+   <details class="tbl"><summary>Прикажи како табела</summary><div class="scroll" id="forestPopTbl"></div></details>
+  </div>
+
+  <div class="sub grid2">
+   <div>
+    <h3>Превенција: што навистина ги намалува повредите и паѓањата</h3>
+    <div class="bars" id="prevBars"></div>
+    <p class="note">Релативно намалување на ризикот / стапката (%). Сивата лента е незначаен ефект.</p>
+   </div>
+   <div>
+    <h3>Домашни наоди од ФФОСЗ</h3>
+    <p class="muted">Tasevski et al. (2019): 6 недели функционален тренинг, 4× неделно, 50 фудбалери (17–30 год.).</p>
+    <div class="bars" id="ffoszBars"></div>
+    <p class="note">Охрабрувачки, но со кратка интервенција и ограничен примерок. Kodzoman et al. (2024): HIIT и степ-аеробик кај 23 рекреативни жени — двете програми ги подобрија моторните способности и телесниот состав, HIIT повеќе за мускулната маса и масното ткиво.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 5. БЕЗБЕДНОСТ ======================= -->
+<section class="band alt" id="bezbednost" aria-labelledby="h-bez">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 5.1 · Епидемиологија на повреди</span><h2 id="h-bez">Ризикот не е во вежбата, туку во начинот на кој се води</h2>
+   <p>HIFT не е инхерентно опасен, но не е ни безризичен. Повеќето ризик-фактори се под влијание на тренерот.</p></div>
+   <a class="readlink" href="esej.html#pog-5-1">Прочитај 5.1 →</a></div>
+  <div class="grid4">
+   <div class="card"><b style="font-size:30px">30,3 %</b><p class="small">вкупна преваленца на повреди (95 % CI 25,3–35,3)<br><span class="muted">Hülsmann et al., 2021</span></p></div>
+   <div class="card"><b style="font-size:30px">3,20</b><p class="small">повреди на 1.000 часа (95 % CI 2,06–4,34)<br><span class="muted">Hülsmann et al., 2021</span></p></div>
+   <div class="card"><b style="font-size:30px">35,3 %</b><p class="small">преваленца во 25 студии, 12.079 вежбачи<br><span class="muted">Ángel Rodríguez et al., 2022</span></p></div>
+   <div class="card"><b style="font-size:22px;line-height:1.25">’Рбет, рамо, колено</b><p class="small">најчесто засегнати регии — заедно над две третини од повредите</p><p class="small muted" style="margin:0">Hülsmann et al., 2021; Ángel Rodríguez et al., 2022</p></div>
+  </div>
+  <div class="sub grid2">
+   <div>
+    <h3>Ризик-фактори од проспективни кохорти</h3>
+    <svg class="chart" id="forestRisk" role="img" aria-label="Односи на шанси за ризик-фактори со 95 % интервали на доверба на логаритамска скала"></svg>
+    <p class="note">Mehrab et al. (2023): 3 кохорти, 691 учесник, 172 повредени. OR на логаритамска скала; доказите се ограничени. Интервалот за искуството ја допира 1.</p>
+    <details class="tbl"><summary>Прикажи како табела</summary><div class="scroll" id="forestRiskTbl"></div></details>
+   </div>
+   <div>
+    <h3>Самопроверка: колку ризик контролирате?</h3>
+    <p class="muted">Означете што применувате на вашите часови.</p>
+    <div class="form" id="riskCheck"></div>
+    <div class="out" id="riskOut" style="margin-top:12px" aria-live="polite"></div>
+   </div>
+  </div>
+  <div class="sub card">
+   <h3>Рабдомиолиза: ретка, но најопасна компликација</h3>
+   <p>Стандардизираните HIFT тренинзи „Fran“ и „Cindy“ достигнуваат 90–95 % HRmax, лактат над 10 mmol/L и RPE над 8/10 (Claudino et al., 2018). Кај неадаптирани лица без постепена прогресија, нагло воведен обем на ексцентрични повторувања носи ризик од напорна рабдомиолиза и акутно бубрежно оштетување. Описите на случаи покажуваат дека ни високата почетна подготвеност не е апсолутна заштита.</p>
+   <p class="muted" style="margin:0">Во повеќето од вклучените студии на Barranco-Ruiz et al. (2020) како причини се наведени заморот, нарушената техника и претходната повреда; почетниците (&lt;6 мес.) имале повисоки шанси од искусните (OR = 3,69; 95 % CI 2,09–6,50; една студија).</p>
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 5. ДИЈАГНОСТИКА ======================= -->
+<section class="band" id="dijagnostika" aria-labelledby="h-dij">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 5.2–5.4 · Скрининг и дијагностика</span><h2 id="h-dij">Скринингот програмира — не предвидува</h2>
+   <p>Безбедната пракса започнува со здравствен скрининг; движечкиот скрининг служи за програмирање и откривање болка.</p></div>
+   <a class="readlink" href="esej.html#pog-5-2">Прочитај 5.2 →</a></div>
+
+  <div class="grid2">
+   <div>
+    <h3>Алгоритам на ACSM пред вклучување во вежбање</h3>
+    <p class="muted">Riebe et al. (2015). Одговорете на трите прашања.</p>
+    <div class="form" id="acsmForm">
+     <fieldset class="f" style="border:0;padding:0;margin:0"><legend class="lbl2">1. Дали лицето вежба редовно (≥ 30 мин. умерено, ≥ 3 дена неделно, последните 3 месеци)?</legend>
+      <div class="radio"><label><input type="radio" name="act" value="y" id="actY">Да</label><label><input type="radio" name="act" value="n" id="actN">Не</label></div></fieldset>
+     <fieldset class="f" style="border:0;padding:0;margin:0"><legend class="lbl2">2. Кардиоваскуларна, метаболичка или бубрежна болест и симптоми?</legend>
+      <div class="radio"><label><input type="radio" name="dis" value="none" id="disN">Нема болест ни симптоми</label><label><input type="radio" name="dis" value="known" id="disK">Позната болест, без симптоми</label><label><input type="radio" name="dis" value="sym" id="disS">Знаци или симптоми</label></div></fieldset>
+     <fieldset class="f" style="border:0;padding:0;margin:0"><legend class="lbl2">3. Посакуван интензитет на програмата</legend>
+      <div class="radio"><label><input type="radio" name="int" value="mod" id="intM">Лесен до умерен</label><label><input type="radio" name="int" value="vig" id="intV">Висок (HIFT, интервали)</label></div></fieldset>
+    </div>
+   </div>
+   <div>
+    <div class="out" id="acsmOut" aria-live="polite"><p class="muted" style="margin:0">Изберете одговори за да ја видите препораката.</p></div>
+    <p class="disc">Образовна симулација на алгоритмот. Не заменува медицинска проценка; секој знак или симптом бара упатување кај лекар. PAR-Q+ (Warburton et al., 2021) се користи паралелно.</p>
+    <div class="card" style="margin-top:14px"><h4>Скор 0 на FMS = болка</h4><p class="small" style="margin:0">Болка на кој било од седумте тестови значи прекин и упатување кај лекар по спортска медицина или физиотерапевт. Тренерот не поставува медицинска дијагноза.</p></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3>Зошто FMS не е „кристална топка“: група од 100 вежбачи</h3>
+   <p class="muted">Со сензитивност 24,7 % и специфичност 85,7 % (Dorrel et al., 2015), сменете колкав дел од групата навистина ќе се повреди.</p>
+   <div class="grid2">
+    <div>
+     <label class="lbl2" for="prev">Дел од групата што ќе се повреди: <b id="prevV">30 %</b></label>
+     <input type="range" id="prev" min="5" max="60" step="5" value="30">
+     <div class="icons" id="icons" role="img" aria-label="Мрежа од 100 вежбачи"></div>
+     <div class="legend"><span><i style="background:var(--orange)"></i>повреден, FMS предупредил</span><span><i style="box-shadow:inset 0 0 0 2px var(--orange)"></i>повреден, FMS пропуштил</span><span><i style="background:var(--blue)"></i>лажна тревога</span><span><i style="background:var(--line)"></i>неповреден, без тревога</span></div>
+    </div>
+    <div>
+     <div class="kpis" id="fmsKpi"></div>
+     <p class="note">Хипотетичка група; пресметката ги користи само објавените сензитивност и специфичност. Доверливоста е добра (ICC = 0,81; Bonazza et al., 2017), но Moran et al. (2017) во 24 студии ја оценија асоцијацијата како мала и недоволна за самостоен скрининг.</p>
+    </div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3>Алатки за теренска проценка</h3>
+   <div class="tabs" role="tablist" id="toolTabs" aria-label="Алатка">
+    <button role="tab" aria-selected="true" data-k="lsi">Враќање во спорт (LSI)</button>
+    <button role="tab" aria-selected="false" data-k="sarc">Скрининг за саркопенија</button>
+    <button role="tab" aria-selected="false" data-k="hr">Зони на пулс за аеробик</button>
+    <button role="tab" aria-selected="false" data-k="tech">Достапни технологии</button>
+   </div>
+   <div class="panel grid2" data-p="lsi">
+    <div class="form">
+     <div class="f"><label for="lsiA">Повредена нога (на пр. висина на скок во cm или сила во N)</label><input type="number" id="lsiA" inputmode="decimal" value="27"></div>
+     <div class="f"><label for="lsiB">Неповредена нога</label><input type="number" id="lsiB" inputmode="decimal" value="31"></div>
+    </div>
+    <div><div class="out" id="lsiOut" aria-live="polite"></div><p class="disc">Ardern et al. (2016): враќањето во спорт е континуум (учество → спорт → перформанси) со објективни критериуми, на пр. LSI ≥ 90 %, без болка и оток и со психолошка подготвеност. Примерните вредности се измислени.</p></div>
+   </div>
+   <div class="panel grid2" data-p="sarc" hidden>
+    <div class="form">
+     <fieldset class="f" style="border:0;padding:0;margin:0"><legend class="lbl2">Пол</legend><div class="radio"><label><input type="radio" name="sex" value="m" id="sexM" checked>Маж</label><label><input type="radio" name="sex" value="f" id="sexF">Жена</label></div></fieldset>
+     <div class="f"><label for="grip">Сила на стисок (kg)</label><input type="number" id="grip" inputmode="decimal" value="29"></div>
+     <div class="f"><label for="chair">Пет станувања од стол (s)</label><input type="number" id="chair" inputmode="decimal" value="13.5" step="0.1"></div>
+    </div>
+    <div><div class="out" id="sarcOut" aria-live="polite"></div><p class="disc">Прагови на EWGSOP2 (Cruz-Jentoft et al., 2019): стисок &lt; 27 kg (мажи) / &lt; 16 kg (жени) или пет станувања &gt; 15 s укажуваат на ниска мускулна сила. Ова е скрининг, не дијагноза. Примерните вредности се измислени.</p></div>
+   </div>
+   <div class="panel grid2" data-p="hr" hidden>
+    <div class="form">
+     <div class="f"><label for="age">Возраст (години)</label><input type="number" id="age" inputmode="numeric" value="35"></div>
+     <p class="small muted" style="margin:0">HRmax = 208 − 0,7 × возраст (Tanaka et al., 2001). Зоните се од Табела 4 во есејот (степ и интервален аеробик).</p>
+    </div>
+    <div><div class="out" id="hrOut" aria-live="polite"></div><p class="disc">Проценка за здрави возрасни; лековите (на пр. бета-блокатори) и индивидуалните разлики ја менуваат вистинската HRmax.</p></div>
+   </div>
+   <div class="panel" data-p="tech" hidden>
+    <div class="grid3">
+     <div class="card"><h4>Платформи за сила</h4><p class="small">Златен стандард за CMJ, SJ и IMTP: стапка на развој на сила, реактивен индекс и асиметрии — основа за критериумско враќање во спорт.</p></div>
+     <div class="card"><h4>My Jump Lab</h4><p class="small">Валидирана апликација за мерење на висината на скокот со обичен паметен телефон (Balsalobre-Fernández et al., 2015).</p></div>
+     <div class="card"><h4>OpenCap</h4><p class="small">Платформа со отворен код што со два паметни телефона дава 3D кинематика и динамика без маркери (Uhlrich et al., 2023).</p></div>
+    </div>
+    <p class="note">Батерии по популација (Табела 3 во есејот): постари — TUG, станувања од стол, стисок, 6MWT; возрасни — OHSA/FMS како квалитативен преглед, тестови на McGill за труп; спортисти — YBT, CMJ/SJ, IMTP, LSI; деца — стандардизирана батерија (на пр. Eurofit) и проценка на биолошката зрелост.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 6. ПРОГРАМИРАЊЕ ======================= -->
+<section class="band alt" id="programiranje" aria-labelledby="h-prog">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 6 · Програмирање, мониторинг и педагогија</span><h2 id="h-prog">Прогресијата се води по оски, не по инспирација</h2>
+   <p>Осумчекорен циклус, структура на часот, 11 оски на комплексност и авторегулација.</p></div>
+   <a class="readlink" href="esej.html#pog-6">Прочитај поглавје 6 →</a></div>
+
+  <h3>Осумчекорен циклус на програмирање</h3>
+  <div class="steps" id="cycle"></div>
+  <div class="card" id="cycleInfo" style="margin-top:12px" aria-live="polite"></div>
+
+  <div class="sub">
+   <h3>Структура на 60-минутна тренинг-единица (RAMP + NSCA редослед)</h3>
+   <div class="timeline" id="session" role="group" aria-label="Фази на часот"></div>
+   <div class="card" id="sessionInfo" style="margin-top:12px" aria-live="polite"></div>
+  </div>
+
+  <div class="sub">
+   <h3>11 оски на комплексност — правило „најмногу две одеднаш“</h3>
+   <p class="muted">La Scala Teixeira et al. (2019). Изберете кои оски ги менувате во следната прогресија.</p>
+   <div class="axes" id="axes"></div>
+   <div class="out" id="axesOut" style="margin-top:12px" aria-live="polite"></div>
+  </div>
+
+  <div class="sub">
+   <h3>Научна селекција на реквизити</h3>
+   <div class="grid4" id="equip"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="monitoring" aria-labelledby="h-mon">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 6.3 · Мониторинг и авторегулација</span><h2 id="h-mon">Мерете го оптоварувањето пред да го зголемите</h2>
+   <p>sRPE, RIR и брзината на шипката се најдостапните алатки за контрола на заморот.</p></div>
+   <a class="readlink" href="esej.html#pog-6-3">Прочитај 6.3 →</a></div>
+  <div class="grid2">
+   <div>
+    <h3>Неделен калкулатор на sRPE</h3>
+    <p class="small muted">За секој ден: RPE (0–10) и траење во минути. Празно = одмор. Пример: неделата 1 од мезоциклусот.</p>
+    <div class="week" id="wkRpe" aria-label="RPE по ден"></div>
+    <div class="week" id="wkMin" aria-label="Минути по ден" style="margin-top:6px"></div>
+    <div class="row" style="margin-top:10px"><button class="btn small ghost" id="wkReset">Врати го примерот</button><button class="btn small ghost" id="wkClear">Исчисти</button></div>
+   </div>
+   <div>
+    <div class="kpis" id="wkKpi" aria-live="polite"></div>
+    <div class="bars" id="wkBars" style="margin-top:14px"></div>
+    <p class="disc">sRPE = RPE × минути (Foster et al., 2001). Монотонија = просечно дневно оптоварување ÷ стандардна девијација; напрегање = неделно оптоварување × монотонија (Foster, 1998). ACWR не се користи слепо поради математичкото спарување (Impellizzeri et al., 2020).</p>
+   </div>
+  </div>
+  <div class="sub grid2">
+   <div>
+    <h3>RPE заснован на повторувања во резерва</h3>
+    <label class="lbl2" for="rpe">RPE: <b id="rpeV">8</b></label>
+    <input type="range" id="rpe" min="5" max="10" step="0.5" value="8">
+    <div class="out" id="rpeOut" aria-live="polite"></div>
+    <p class="disc">Скала на Zourdos et al. (2016): RPE 8 ≈ 2 технички чисти повторувања во резерва.</p>
+   </div>
+   <div>
+    <h3>Тренинг заснован на брзина: колку да се замори серијата?</h3>
+    <div class="bars" id="vbtBars"></div>
+    <p class="note">Pareja-Blanco et al. (2017): прекин при 20 % наспроти 40 % губиток на брзина — слична сила, поголем напредок во CMJ, околу 40 % помалку повторувања. Мета-анализата на Liao et al. (2021) не утврди супериорност на VBT над % 1RM.</p>
+   </div>
+  </div>
+  <div class="sub">
+   <h3>Методички одлуки: што покажуваат мета-анализите</h3>
+   <div class="legend"><span><i style="background:var(--blue)"></i>Периодизација</span><span><i style="background:var(--aqua)"></i>VBT</span><span><i style="background:var(--orange)"></i>Фокус на вниманието</span><span>◆ коригирано за пристрасност (без CI)</span></div>
+   <svg class="chart" id="forestMeth" role="img" aria-label="Forest-график на големините на ефект за периодизација, VBT и фокус на вниманието"></svg>
+   <p class="note">Moesgaard et al. (2022); Liao et al. (2021); Chua et al. (2021); McKay et al. (2024). По корекцијата за пристрасност на објавувањето, предноста на надворешниот фокус речиси исчезнува.</p>
+   <details class="tbl"><summary>Прикажи како табела</summary><div class="scroll" id="forestMethTbl"></div></details>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="mezociklus" aria-labelledby="h-mez">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 6.5 · Применет модел</span><h2 id="h-mez">Четиринеделен мезоциклус: 35-годишен седентарен возрасен</h2>
+   <p>3 × 60 мин. неделно по PAR-Q+; функционални обрасци, пилатес и аеробик; растоварување во четвртата недела.</p></div>
+   <a class="readlink" href="esej.html#pog-6-5">Табела 4 во есејот →</a></div>
+  <div class="grid2">
+   <div>
+    <div class="bars" id="mesoBars"></div>
+    <p class="note">Неделен sRPE = просечен RPE × 60 мин. × 3 сесии (AU).</p>
+   </div>
+   <div class="card"><div class="row" style="justify-content:space-between"><b>Следење на сесиите</b><span class="score" id="mesoDone">0 / 12</span></div><p class="small muted">Означете ги завршените сесии — се зачувуваат во овој прелистувач.</p><div id="mesoChecks"></div></div>
+  </div>
+  <div class="tabs" role="tablist" id="mesoTabs" aria-label="Недела" style="margin-top:22px"></div>
+  <div id="mesoWeek" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- ======================= 7. ЕТИКА ======================= -->
+<section class="band" id="etika" aria-labelledby="h-et">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 7 · Компетенции, етика и правна рамка</span><h2 id="h-et">Дипломата обврзува: опсег на работа, согласност и заштита на податоци</h2>
+   <p>Компетенциите по EQF/EREPS, етичките начела и законските обврски во Северна Македонија.</p></div>
+   <a class="readlink" href="esej.html#pog-7">Прочитај поглавје 7 →</a></div>
+  <h3>Скала на компетенции</h3>
+  <div class="scroll"><table class="stack" id="eqf"><thead><tr><th>Ниво</th><th>Европска рамка (EREPS)</th><th>ACSM / NSCA</th><th>Македонски контекст</th><th>Опсег на работа</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">EQF-нивоата се ориентациски. Од 2036 г. NSCA бара диплома од акредитирана програма за CSCS.</p>
+  <div class="sub grid2">
+   <div>
+    <h3>Антиноцебо комуникација</h3>
+    <p class="muted">Застрашувачките изјави создаваат страв од движење (Slater et al., 2019). Кликнете на изјава за професионална преформулација.</p>
+    <div id="nocebo"></div>
+   </div>
+   <div>
+    <h3>Пред првиот час: правна контролна листа</h3>
+    <div class="form" id="legal"></div>
+    <div class="out" id="legalOut" style="margin-top:12px" aria-live="polite"></div>
+   </div>
+  </div>
+  <div class="sub">
+   <h3>Три стратешки препораки за Северна Македонија</h3>
+   <div class="grid3">
+    <div class="card"><h4>Национален регистар на лиценцирани тренери</h4><p class="small">Во фитнесот, функционалниот тренинг, пилатесот и аеробикот, усогласен со EQF/EREPS и со надлежностите на државните органи за спорт.</p></div>
+    <div class="card"><h4>Практична дијагностичка и технолошка обука</h4><p class="small">Во студиските програми на ФФОСЗ: скрининг на ACSM, My Jump Lab, OpenCap и интегрирано програмирање со пилатес и аеробик.</p></div>
+    <div class="card"><h4>Домашни лонгитудинални истражувања</h4><p class="small">За безбедноста, инциденцата на повреди и долгорочните здравствени ефекти на фитнес и групните програми кај македонската популација.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 8. ЗАКЛУЧОК И ДЕБАТИ ======================= -->
+<section class="band dark" id="zakluchok" aria-labelledby="h-zak">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Поглавје 8 · Заклучок</span><h2 id="h-zak">Пет прашања, пет одговори</h2>
+   <p>Истражувачките прашања од воведот и одговорите од синтезата на доказите.</p></div>
+   <a class="readlink" href="esej.html#pog-8">Прочитај го заклучокот →</a></div>
+  <div id="qa"></div>
+  <p class="thesis" style="margin-top:24px">Вистинската стручност не се мери со бројот на атрактивни вежби, туку со способноста научно да се образложи <i>кога, за кого, со какво дозирање и зошто</i> се избира секоја движечка задача.</p>
+ </div>
+</section>
+
+<section class="band" id="debati" aria-labelledby="h-deb">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Критичка синтеза</span><h2 id="h-deb">Пет научни дебати што ги отвора есејот</h2>
+   <p>Академската зрелост е во соочувањето на спротивставени ставови — и во синтезата.</p></div></div>
+  <div id="debates"></div>
+ </div>
+</section>
+
+<!-- ======================= ОДБРАНА ======================= -->
+<section class="band alt" id="odbrana" aria-labelledby="h-odb">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Подготовка за одбрана</span><h2 id="h-odb">Вежбајте ги аргументите пред комисијата</h2>
+   <p>Квиз со објаснувања, картички со поими и најверојатните прашања со скица на одговор.</p></div></div>
+  <div class="tabs" role="tablist" id="defTabs" aria-label="Вид вежба">
+   <button role="tab" aria-selected="true" data-k="quiz">Квиз</button>
+   <button role="tab" aria-selected="false" data-k="flash">Картички</button>
+   <button role="tab" aria-selected="false" data-k="komisija">Прашања од комисијата</button>
+  </div>
+  <div class="panel" data-p="quiz">
+   <div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="score" id="quizScore">0 / 0</span><button class="btn small ghost" id="quizReset">Почни одново</button></div>
+   <div id="quiz"></div>
+  </div>
+  <div class="panel" data-p="flash" hidden>
+   <div class="flash"><div class="cardf" id="fc" tabindex="0" role="button" aria-label="Сврти ја картичката"><div class="face front" id="fcF"></div><div class="face back" id="fcB"></div></div></div>
+   <div class="galnav"><button class="tbtn" id="fcPrev" aria-label="Претходна" style="background:var(--navy)"><svg><use href="#i-prev"/></svg></button><span id="fcN" class="small muted"></span><button class="tbtn" id="fcNext" aria-label="Следна" style="background:var(--navy)"><svg><use href="#i-next"/></svg></button><button class="btn small ghost" id="fcShuffle">Измешај</button></div>
+   <p class="note">Кликнете или притиснете Space за да ја свртите картичката; стрелки лево/десно за навигација.</p>
+  </div>
+  <div class="panel" data-p="komisija" hidden><div id="komisija"></div></div>
+ </div>
+</section>
+
+<!-- ======================= МИТОВИ ======================= -->
+<section class="band" id="mitovi" aria-labelledby="h-mit">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Митови, наука и етика</span><h2 id="h-mit">Десет мита од фитнес-салата и што велат доказите</h2>
+   <p>Кликнете на мит за научниот одговор.</p></div></div>
+  <div class="grid2" id="myths"></div>
+ </div>
+</section>
+
+<!-- ======================= МАТЕРИЈАЛИ ======================= -->
+<section class="band dark" id="materijali" aria-labelledby="h-mat">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Материјали</span><h2 id="h-mat">Слушајте, гледајте, преземете</h2>
+   <p>Сите делови на трудот на едно место — достапни и без интернет по инсталирање.</p></div></div>
+  <div class="media">
+   <div>
+    <h3>Видео-преглед (8 мин.)</h3>
+    <video controls preload="metadata" poster="slajdovi/temna/01.webp" src="materijali/Video_Funkcionalen_trening.mp4">Вашиот прелистувач не поддржува видео. <a href="materijali/Video_Funkcionalen_trening.mp4">Преземи го видеото</a>.</video>
+    <h3 style="margin-top:22px">Подкасти</h3>
+    <div class="pod">
+     <h4>„Функционален тренинг: митови, наука и етика“ <span class="small" style="opacity:.75;font-weight:400">· 8 мин., краток преглед</span></h4>
+     <audio controls preload="none" src="materijali/Podkast_Funkcionalen_trening.m4a">Вашиот прелистувач не поддржува аудио. <a href="materijali/Podkast_Funkcionalen_trening.m4a">Преземи го подкастот</a>.</audio>
+     <div class="row" style="margin-top:10px"><span class="small muted">Брзина:</span><button class="chip" data-rate="1" aria-pressed="true">1×</button><button class="chip" data-rate="1.25" aria-pressed="false">1,25×</button><button class="chip" data-rate="1.5" aria-pressed="false">1,5×</button></div>
+    </div>
+    <div class="pod">
+     <h4>„Науката зад функционалниот тренинг“ <span class="small" style="opacity:.75;font-weight:400">· 36 мин., подолг разговор</span></h4>
+     <audio controls preload="none" src="materijali/Podkast_Naukata_zad_FT.m4a">Вашиот прелистувач не поддржува аудио. <a href="materijali/Podkast_Naukata_zad_FT.m4a">Преземи го подкастот</a>.</audio>
+     <div class="row" style="margin-top:10px"><span class="small muted">Брзина:</span><button class="chip" data-rate="1" aria-pressed="true">1×</button><button class="chip" data-rate="1.25" aria-pressed="false">1,25×</button><button class="chip" data-rate="1.5" aria-pressed="false">1,5×</button></div>
+    </div>
+   </div>
+   <div>
+    <h3>Преземи</h3>
+    <div class="dls" id="dls"></div>
+    <div class="row" style="margin-top:14px"><button class="btn small" id="cacheAll" hidden><svg><use href="#i-down"/></svg>Зачувај сè за офлајн</button><span class="small" id="cacheMsg" aria-live="polite"></span></div>
+   </div>
+  </div>
+  <div class="sub">
+   <div class="row" style="justify-content:space-between"><h3 style="margin:0">Слајдови од презентациите</h3>
+    <div class="tabs" role="tablist" id="deckTabs" aria-label="Презентација" style="margin:0"><button role="tab" aria-selected="true" data-k="svetla">Светла верзија</button><button role="tab" aria-selected="false" data-k="temna">Темна верзија</button></div></div>
+   <div class="gal" id="gal" tabindex="0" aria-label="Галерија слајдови; користете стрелки лево и десно" style="margin-top:14px"></div>
+   <div class="galnav"><button class="tbtn" id="galPrev" aria-label="Претходен слајд"><svg><use href="#i-prev"/></svg></button><span class="small" id="galN"></span><button class="tbtn" id="galNext" aria-label="Следен слајд"><svg><use href="#i-next"/></svg></button></div>
+  </div>
+  <details class="acc sub" style="background:#16304f;border-color:#2a4a72;color:#fff">
+   <summary>Важно: исправки за презентациите, подкастите и видеото</summary>
+   <div>
+    <p>Презентациите, подкастите и видеото се автоматски генерирани прегледи на трудот, а дел од нив се направени од претходната верзија на есејот. Каде што се разликуваат, важи <a href="esej.html">уредениот есеј</a>. Познати разлики во слајдовите:</p>
+    <ul class="errata">
+     <li>„ACSM 2026 — тренд број 10 / десетто место“ → есејот: функционалниот фитнес е <b>меѓу првите десет</b> трендови (точниот ранг не е потврден).</li>
+     <li>„+34 % ризичен напор на рамо“ → Kibler: 20 % помалку енергија од колковите и трупот бара околу <b>34 % поголема ротациска брзина</b> во рамото.</li>
+     <li>„−70 % сила на нестабилна подлога“ → Behm et al. (2015) покажуваат <b>ограничени дополнителни ефекти</b> од нестабилниот тренинг; бројката 70 % не потекнува од таа мета-анализа.</li>
+     <li>„Стручниот надзор директно спречува повреди“ → тоа е <b>препорака на авторите</b> (Mehrab et al., 2023), а не измерен наод.</li>
+     <li>„Почетници OR 3,69“ → наод од <b>една студија</b> во прегледот на Barranco-Ruiz et al. (2020).</li>
+     <li>„VBT (Wang 2026)“ → изворот не постои; Liao et al. (2021) не утврдија супериорност на VBT.</li>
+     <li>„МАКфит — национален систем“ → не е пронајден јавно достапен извор; есејот наведува Eurofit.</li>
+    </ul>
+    <p class="small" style="margin:0">Двата подкаста и видеото не можеа да се проверат збор по збор; слушајте ги критички, со есејот како референца.</p>
+   </div>
+  </details>
+ </div>
+</section>
+
+<!-- ======================= РЕЧНИК ======================= -->
+<section class="band" id="rechnik" aria-labelledby="h-rec">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Речник</span><h2 id="h-rec">Поими и кратенки од есејот</h2>
+   <p>Пребарувајте по кратенка или по македонски поим.</p></div></div>
+  <input type="search" id="glossQ" placeholder="На пр. RFD, монотонија, PHV…" aria-label="Пребарај во речникот">
+  <div class="gloss" id="gloss"></div>
+ </div>
+</section>
+
+<section class="band alt" id="instaliraj" aria-labelledby="h-ins">
+ <div class="wrap">
+  <div class="shead"><div><span class="chap">Апликација</span><h2 id="h-ins">Инсталирајте ја страницата како апликација</h2>
+   <p>Работи офлајн, се отвора од почетниот екран и се ажурира сама.</p></div></div>
+  <div class="grid3">
+   <div class="card"><h4>Android (Chrome)</h4><p class="small">Отворете ја страницата → мени ⋮ → <b>Инсталирај апликација</b> (или <b>Додај на почетен екран</b>). Копчето „Инсталирај“ горе се појавува автоматски кога е можно.</p></div>
+   <div class="card"><h4>iPhone и iPad (Safari)</h4><p class="small">Копче за споделување → <b>Add to Home Screen</b>. Апликацијата се отвора на цел екран.</p></div>
+   <div class="card"><h4>Windows и Mac (Edge, Chrome)</h4><p class="small">Иконата за инсталација во адресната лента, или мени → <b>Апликации → Инсталирај</b>.</p></div>
+  </div>
+  <p class="note">Инсталирањето и офлајн-режимот работат кога страницата е отворена преку <b>https://</b> адреса (на пр. GitHub Pages или Netlify). Отворена директно од папка, страницата работи целосно, но без инсталација. Upatstvo.txt во папката ги опишува чекорите, вклучително и правењето APK за Android.</p>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <div class="wrap cols">
+  <div>
+   <h4>Како да се цитира</h4>
+   <div class="cite-box" id="citeTxt">Богданоски, Л. (2026). <i>Професионален пристап во функционалниот тренинг</i> [Академски есеј, Универзитет „Св. Кирил и Методиј“ во Скопје, Факултет за физичко образование, спорт и здравје].</div>
+   <button class="btn small" id="copyCite" style="margin-top:10px"><svg><use href="#i-copy"/></svg>Копирај го цитатот</button>
+  </div>
+  <div>
+   <h4>За страницата</h4>
+   <p>Придружник на уредената верзија на есејот (декември 2026). Сите бројки се проверени во оригиналните извори преку DOI и Europe PMC; списокот на измени е во „Белешки за измените“.</p>
+  </div>
+  <div>
+   <h4>Брзи врски</h4>
+   <p><a href="esej.html">Целиот есеј</a><br><a href="esej.html#literatura">Литература</a><br><a href="#odbrana">Квиз за одбрана</a><br><a href="#materijali">Материјали</a></p>
+  </div>
+  <div>
+   <h4>Дополнителни извори на страницата</h4>
+   <p class="small">Формулите во калкулаторите што не се дел од литературата на есејот:</p>
+   <p class="small">Foster, C. (1998). Monitoring training in athletes with reference to overtraining syndrome. <i>Medicine &amp; Science in Sports &amp; Exercise, 30</i>(7), 1164–1168. <a href="https://doi.org/10.1097/00005768-199807000-00023" rel="noopener">doi:10.1097/00005768-199807000-00023</a></p>
+   <p class="small">Tanaka, H., Monahan, K. D., &amp; Seals, D. R. (2001). Age-predicted maximal heart rate revisited. <i>Journal of the American College of Cardiology, 37</i>(1), 153–156. <a href="https://doi.org/10.1016/S0735-1097(00)01054-8" rel="noopener">doi:10.1016/S0735-1097(00)01054-8</a></p>
+  </div>
+ </div>
+</footer>
+
+<dialog class="search" id="searchDlg" aria-label="Пребарување">
+ <div class="sbar"><input type="search" id="sq" placeholder="Пребарај модули, поими, митови, поглавја…" aria-label="Поим за пребарување"><button class="tbtn" style="background:var(--navy)" id="sClose" aria-label="Затвори">Esc</button></div>
+ <ul id="sres"></ul>
+</dialog>
+<div class="tip" id="tip" role="status"></div>
+<div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastBtn" hidden></button></div>
+
+<script src="js/app.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>

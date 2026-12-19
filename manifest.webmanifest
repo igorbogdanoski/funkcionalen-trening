@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Професионален пристап во функционалниот тренинг",
+  "short_name": "Функц. тренинг",
+  "description": "Интерактивен академски придружник на есејот: докази, дијагностика, програмирање, етика, квиз за одбрана, подкаст, видео и материјали — и без интернет.",
+  "lang": "mk",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#10223a",
+  "theme_color": "#10223a",
+  "categories": ["education", "health", "sports"],
+  "icons": [
+    { "src": "ikoni/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikoni/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikoni/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Читај го есејот", "short_name": "Есеј", "url": "./esej.html", "icons": [{ "src": "ikoni/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Квиз за одбрана", "short_name": "Квиз", "url": "./index.html#odbrana", "icons": [{ "src": "ikoni/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Материјали", "short_name": "Материјали", "url": "./index.html#materijali", "icons": [{ "src": "ikoni/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
